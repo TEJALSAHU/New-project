@@ -9,7 +9,8 @@
     <h1>welcome to my home page</h1>
 
     <h1> User Input Form</h1>
-    <form method="get">
+    <form method="post">
+        {% csrf_token %}
         <!-- 3 : name, mobile , email -->
         <label for="name">Name:</label>
         <input type="text" id="name" name="var_name"><br><br>

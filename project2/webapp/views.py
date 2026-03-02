@@ -1,6 +1,7 @@
 from django.shortcuts import redirect, render,HttpResponse
 from webapp. models import TableOne
 
+
 # Create your views here.
 
 def home(request):

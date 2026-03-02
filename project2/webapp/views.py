@@ -1,5 +1,5 @@
 from django.shortcuts import render,HttpResponse
-
+from project2. models import TableOne
 # Create your views here.
 
 def home(request):
